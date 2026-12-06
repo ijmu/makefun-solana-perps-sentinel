@@ -1,0 +1,27 @@
+{
+  "positions": [
+    {
+      "id": "paper-0001",
+      "side": "short",
+      "entry": 64.65,
+      "entry_time": "2026-12-04T16:19:51.123056+00:00",
+      "stake_usd": 10.0,
+      "risk_unit": 1.0289,
+      "invalidation": 65.6789,
+      "take_profit": 62.0777,
+      "peak_r": 6.278549907668392,
+      "status": "settled",
+      "signal_inputs": {
+        "price": 64.65,
+        "ma60": 68.9565,
+        "dif": -0.9185,
+        "macd_hist": -0.2561,
+        "hourly_vol": 0.01061
+      },
+      "exit_price": 58.19,
+      "exit_reason": "take_profit",
+      "exit_time": "2026-12-06T01:35:07.684326+00:00",
+      "pnl_usd": 62.7855
+    }
+  ]
+}
