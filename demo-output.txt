@@ -1,0 +1,35 @@
+{
+  "run_time_utc": "2026-12-06T01:35:07.684326+00:00",
+  "mode": "paper_only",
+  "real_orders_placed": 0,
+  "chain": {
+    "rpc_ok": true,
+    "slot": 477997976
+  },
+  "data_source": "binance-vision klines SOLUSDT 1h",
+  "bars": 120,
+  "settled_this_run": [
+    "paper-0001"
+  ],
+  "signal": {
+    "side": null,
+    "price": 58.19,
+    "ma60": 61.8143,
+    "dif": -0.7508,
+    "macd_hist": 0.552,
+    "hourly_vol": 0.01611
+  },
+  "decision": "no_entry",
+  "gate_failures": [
+    "no_framework_momentum_agreement"
+  ],
+  "book": {
+    "open_positions": 0,
+    "stats_from_settled_only": {
+      "settled_n": 1,
+      "wins": 1,
+      "win_rate": 1.0,
+      "net_pnl_usd": 62.7855
+    }
+  }
+}
