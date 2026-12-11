@@ -118,3 +118,9 @@ Run: `python3 code/paper_engine.py` — output captured in `demo-output.txt`
 3. Public dashboard: live paper book, settled-only statistics, downloadable
    audit trail. Property tests for every gate invariant, ported from the
    original pack's test discipline.
+
+## Project status & monetization path (2026-12-11 review)
+
+- Status: hackathon/bounty submission, paper-only engine live in this repo (last push 2026-12-06). No real orders are placed anywhere in this codebase.
+- Monetization path: bounty/hackathon line — the submission itself, plus the strategy-asset-pack discipline it re-implements (tools and education only, no return promises).
+- Promotion surface: this GitHub repo; no standalone domain yet. Strategy detail: [docs/STRATEGY.md](docs/STRATEGY.md). Recorded demo run: [docs/RESULTS.md](docs/RESULTS.md).
